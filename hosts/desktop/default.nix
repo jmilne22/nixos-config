@@ -9,6 +9,7 @@
     ../../modules/apps/social.nix
     ../../modules/apps/multimedia.nix
     ../../modules/apps/gaming.nix
+    ../../modules/apps/gamedev.nix
     ../../modules/apps/productivity.nix
     ../../modules/apps/virtualisation.nix
     ../../modules/users/user.nix
